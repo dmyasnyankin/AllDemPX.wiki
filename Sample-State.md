@@ -1,4 +1,4 @@
-
+```js
 {
   entities: {
     posts: {
@@ -33,7 +33,7 @@
         id: 21,
         username: "nice_pics",
         authoredPostIds: [2],
-        followedPostIds: [1, 3]
+        followedPostIds: [1, 3],
       }
     }
   },
@@ -46,3 +46,4 @@
   },
   session: { currentUserId: 21 }
 }
+```
