@@ -4,5 +4,5 @@ Welcome to the AllDemPX wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
