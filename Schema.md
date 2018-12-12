@@ -12,7 +12,7 @@ column name     | data type | details
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `posts`
+## `photos`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
