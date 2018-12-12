@@ -23,7 +23,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/users/:userId`
   * ProfileComponent
-  * PostIndex
+  * UserIndex
     * PostIndexItem
 
 * `/posts/new`
