@@ -28,11 +28,11 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`post_id  `     | string    | not null, indexed, foreign_key
-`user_id  `     | string    | not null, indexed, foreign_key
+`photos_id  `   | string    | not null, indexed, foreign_key
+`author_id  `   | string    | not null, indexed, foreign_key
 `created_at  `  | datetime  | not null
 `updated_at  `  | datetime  | not null
-* `user_id` references `users`
-* `post_id` references `posts`
-* index on `[:user_id, :post_id], unique: true`
-* index on `:user_id, unique: true`
+* `author_id` references `users`
+* `photo_id` references `photos`
+* index on `[:author_id, :photo_id], unique: true`
+* index on `:author_id, unique: true`
