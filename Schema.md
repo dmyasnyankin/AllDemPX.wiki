@@ -28,7 +28,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`photos_id  `   | string    | not null, indexed, foreign_key
+`photo_id  `   | string    | not null, indexed, foreign_key
 `author_id  `   | string    | not null, indexed, foreign_key
 `created_at  `  | datetime  | not null
 `updated_at  `  | datetime  | not null
