@@ -1,5 +1,5 @@
 Welcome to the AllDemPX wiki!
-[AllDemPX Live]()
+[AllDemPX Live](https://all-dem-px.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
